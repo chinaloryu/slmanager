@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}{{ _('Short Link Details - Short Link Manager') }}{% endblock %}
+
+{% block content %}
+<div class="detail-container">
+    <h2>{{ _('Short Link Details') }}</h2>
+    
+    <div class="detail-card">
+        <div class="detail-row">
+            <label>{{ _('Description:') }}</label>
+            <div class="detail-value">{{ shortlink.description or _('N/A') }}</div>
+        </div>
+        
+        <div class="detail-row">
+            <label>{{ _('Short Code:') }}</label>
+            <div class="detail-value">{{ shortlink.short_code }}</div>
+        </div>
+        
+        <div class="detail-row">
+            <label>{{ _('Original URL:') }}</label>
+            <div class="detail-value">
+                <a href="{{ shortlink.original_url }}" target="_blank">{{ shortlink.original_url }}</a>
+            </div>
+        </div>
+        
+        <div class="detail-row">
+            <label>{{ _('Verification Code:') }}</label>
+            <div class="detail-value">{{ shortlink.verification_code }}</div>
+        </div>
+        
+        <div class="detail-row">
+            <label>{{ _('Created At:') }}</label>
+            <div class="detail-value">{{ shortlink.created_at }}</div>
+        </div>
+        
+        <div class="detail-actions">
+            <a href="{{ url_for('edit_shortlink', id=shortlink.id) }}" class="btn btn-primary">{{ _('Edit') }}</a>
+            <a href="{{ url_for('dashboard') }}" class="btn btn-secondary">{{ _('Back to Dashboard') }}</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="{{ g.locale }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{{ _('Short Link Manager') }}{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <h1><a href="{{ url_for('index') }}">{{ _('Short Link Manager') }}</a></h1>
+            <div class="nav-links">
+                {% if session.user_id %}
+                    <a href="{{ url_for('dashboard') }}">{{ _('Dashboard') }}</a>
+                    <a href="{{ url_for('logout') }}">{{ _('Logout') }}</a>
+                {% else %}
+                    <a href="{{ url_for('login') }}">{{ _('Login') }}</a>
+                {% endif %}
+                <!-- Language selector -->
+                <div class="language-selector">
+                    <a href="{{ url_for('set_language', language='zh') }}" class="{% if session.language == 'zh' or (session.language is not defined and 'zh' in request.accept_languages.values()) %}active{% endif %}">中文</a> | 
+                    <a href="{{ url_for('set_language', language='en') }}" class="{% if session.language == 'en' or (session.language is not defined and 'en' in request.accept_languages.values()) %}active{% endif %}">English</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container">
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                {% for message in messages %}
+                    <div class="flash-message">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+        
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>

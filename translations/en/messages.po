@@ -1,0 +1,139 @@
+# English translations for Short Link Manager
+# Short Link Manager English translations
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Base template
+msgid "Short Link Manager"
+msgstr "Short Link Manager"
+
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Logout"
+msgstr "Logout"
+
+msgid "Login"
+msgstr "Login"
+
+# Login page
+msgid "Login - Short Link Manager"
+msgstr "Login - Short Link Manager"
+
+msgid "Username:"
+msgstr "Username:"
+
+msgid "Password:"
+msgstr "Password:"
+
+msgid "Login"
+msgstr "Login"
+
+msgid "Invalid username or password!"
+msgstr "Invalid username or password!"
+
+msgid "Username and password are required!"
+msgstr "Username and password are required!"
+
+# Dashboard
+msgid "Welcome, %(username)s!"
+msgstr "Welcome, %(username)s!"
+
+msgid "Create New Short Link"
+msgstr "Create New Short Link"
+
+msgid "Your Short Links"
+msgstr "Your Short Links"
+
+msgid "You haven't created any short links yet."
+msgstr "You haven't created any short links yet."
+
+msgid "No description"
+msgstr "No description"
+
+msgid "Edit"
+msgstr "Edit"
+
+msgid "Delete"
+msgstr "Delete"
+
+msgid "Are you sure you want to delete this short link?"
+msgstr "Are you sure you want to delete this short link?"
+
+# Create Short Link
+msgid "Create Short Link - Short Link Manager"
+msgstr "Create Short Link - Short Link Manager"
+
+msgid "Create New Short Link"
+msgstr "Create New Short Link"
+
+msgid "Original URL:"
+msgstr "Original URL:"
+
+msgid "Description (Optional):"
+msgstr "Description (Optional):"
+
+msgid "Create Short Link"
+msgstr "Create Short Link"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "URL is required!"
+msgstr "URL is required!"
+
+msgid "Short link created successfully!"
+msgstr "Short link created successfully!"
+
+# Edit Short Link
+msgid "Edit Short Link - Short Link Manager"
+msgstr "Edit Short Link - Short Link Manager"
+
+msgid "Edit Short Link"
+msgstr "Edit Short Link"
+
+msgid "Update Short Link"
+msgstr "Update Short Link"
+
+msgid "Short link updated successfully!"
+msgstr "Short link updated successfully!"
+
+# Short Link Detail
+msgid "Short Link Details - Short Link Manager"
+msgstr "Short Link Details - Short Link Manager"
+
+msgid "Short Link Details"
+msgstr "Short Link Details"
+
+msgid "Description:"
+msgstr "Description:"
+
+msgid "Short Code:"
+msgstr "Short Code:"
+
+msgid "Original URL:"
+msgstr "Original URL:"
+
+msgid "Verification Code:"
+msgstr "Verification Code:"
+
+msgid "Created At:"
+msgstr "Created At:"
+
+msgid "Back to Dashboard"
+msgstr "Back to Dashboard"
+
+# Delete
+msgid "Short link deleted successfully!"
+msgstr "Short link deleted successfully!"
+
+msgid "Short link not found!"
+msgstr "Short link not found!"
+
+# Logout
+msgid "You have been logged out."
+msgstr "You have been logged out."

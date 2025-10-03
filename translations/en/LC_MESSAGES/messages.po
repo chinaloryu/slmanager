@@ -1,0 +1,189 @@
+# English translations for PROJECT.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-10-02 13:10+0800\n"
+"PO-Revision-Date: 2025-10-02 13:10+0800\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: app.py:67
+msgid "Username and password are required!"
+msgstr "Username and password are required!"
+
+#: app.py:76
+msgid "Login successful!"
+msgstr "Login successful!"
+
+#: app.py:79
+msgid "Invalid username or password!"
+msgstr "Invalid username or password!"
+
+#: app.py:90
+msgid "You have been logged out."
+msgstr "You have been logged out."
+
+#: app.py:124 app.py:171
+msgid "URL is required!"
+msgstr "URL is required!"
+
+#: app.py:146
+msgid "Short link created successfully!"
+msgstr "Short link created successfully!"
+
+#: app.py:163 app.py:199 app.py:222 app.py:240
+msgid "Short link not found!"
+msgstr "Short link not found!"
+
+#: app.py:181
+msgid "Short link updated successfully!"
+msgstr "Short link updated successfully!"
+
+#: app.py:206
+msgid "Short link deleted successfully!"
+msgstr "Short link deleted successfully!"
+
+#: templates/base.html:6 templates/base.html:12
+msgid "Short Link Manager"
+msgstr "Short Link Manager"
+
+#: templates/base.html:15
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: templates/base.html:16
+msgid "Logout"
+msgstr "Logout"
+
+#: templates/base.html:18 templates/login.html:7 templates/login.html:17
+msgid "Login"
+msgstr "Login"
+
+#: templates/create_shortlink.html:3
+msgid "Create Short Link - Short Link Manager"
+msgstr "Create Short Link - Short Link Manager"
+
+#: templates/create_shortlink.html:7 templates/dashboard.html:10
+msgid "Create New Short Link"
+msgstr "Create New Short Link"
+
+#: templates/create_shortlink.html:10 templates/edit_shortlink.html:10
+#: templates/shortlink_detail.html:21
+msgid "Original URL:"
+msgstr "Original URL:"
+
+#: templates/create_shortlink.html:14 templates/edit_shortlink.html:14
+msgid "Description (Optional):"
+msgstr "Description (Optional):"
+
+#: templates/create_shortlink.html:15
+msgid "Description of this link"
+msgstr "Description of this link"
+
+#: templates/create_shortlink.html:17
+msgid "Create Short Link"
+msgstr "Create Short Link"
+
+#: templates/create_shortlink.html:18 templates/edit_shortlink.html:26
+msgid "Cancel"
+msgstr "Cancel"
+
+#: templates/dashboard.html:3
+msgid "Dashboard - Short Link Manager"
+msgstr "Dashboard - Short Link Manager"
+
+#: templates/dashboard.html:7
+#, python-format
+msgid "Welcome, %(username)s!"
+msgstr "Welcome, %(username)s!"
+
+#: templates/dashboard.html:13
+msgid "Your Short Links"
+msgstr "Your Short Links"
+
+#: templates/dashboard.html:22
+msgid "No description"
+msgstr "No description"
+
+#: templates/dashboard.html:30 templates/shortlink_detail.html:38
+msgid "Edit"
+msgstr "Edit"
+
+#: templates/dashboard.html:32
+msgid "Are you sure you want to delete this short link?"
+msgstr "Are you sure you want to delete this short link?"
+
+#: templates/dashboard.html:32
+msgid "Delete"
+msgstr "Delete"
+
+#: templates/dashboard.html:38
+msgid "You haven't created any short links yet."
+msgstr "You haven't created any short links yet."
+
+#: templates/edit_shortlink.html:3
+msgid "Edit Short Link - Short Link Manager"
+msgstr "Edit Short Link - Short Link Manager"
+
+#: templates/edit_shortlink.html:7
+msgid "Edit Short Link"
+msgstr "Edit Short Link"
+
+#: templates/edit_shortlink.html:18 templates/shortlink_detail.html:16
+msgid "Short Code:"
+msgstr "Short Code:"
+
+#: templates/edit_shortlink.html:22 templates/shortlink_detail.html:28
+msgid "Verification Code:"
+msgstr "Verification Code:"
+
+#: templates/edit_shortlink.html:25
+msgid "Update Short Link"
+msgstr "Update Short Link"
+
+#: templates/login.html:3
+msgid "Login - Short Link Manager"
+msgstr "Login - Short Link Manager"
+
+#: templates/login.html:10
+msgid "Username:"
+msgstr "Username:"
+
+#: templates/login.html:14
+msgid "Password:"
+msgstr "Password:"
+
+#: templates/shortlink_detail.html:3
+msgid "Short Link Details - Short Link Manager"
+msgstr "Short Link Details - Short Link Manager"
+
+#: templates/shortlink_detail.html:7
+msgid "Short Link Details"
+msgstr "Short Link Details"
+
+#: templates/shortlink_detail.html:11
+msgid "Description:"
+msgstr "Description:"
+
+#: templates/shortlink_detail.html:12
+msgid "N/A"
+msgstr "N/A"
+
+#: templates/shortlink_detail.html:33
+msgid "Created At:"
+msgstr "Created At:"
+
+#: templates/shortlink_detail.html:39
+msgid "Back to Dashboard"
+msgstr "Back to Dashboard"

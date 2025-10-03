@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}{{ _('Edit Short Link - Short Link Manager') }}{% endblock %}
+
+{% block content %}
+<div class="form-container">
+    <h2>{{ _('Edit Short Link') }}</h2>
+    <form method="POST">
+        <div class="form-group">
+            <label for="original_url">{{ _('Original URL:') }}</label>
+            <input type="url" id="original_url" name="original_url" required value="{{ shortlink.original_url }}">
+        </div>
+        <div class="form-group">
+            <label for="description">{{ _('Description (Optional):') }}</label>
+            <input type="text" id="description" name="description" value="{{ shortlink.description or '' }}">
+        </div>
+        <div class="form-group">
+            <label>{{ _('Short Code:') }}</label>
+            <input type="text" value="{{ shortlink.short_code }}" readonly>
+        </div>
+        <div class="form-group">
+            <label>{{ _('Verification Code:') }}</label>
+            <input type="text" value="{{ shortlink.verification_code }}" readonly>
+        </div>
+        <button type="submit" class="btn btn-primary">{{ _('Update Short Link') }}</button>
+        <a href="{{ url_for('dashboard') }}" class="btn btn-secondary">{{ _('Cancel') }}</a>
+    </form>
+</div>
+{% endblock %}
